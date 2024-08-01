@@ -12,5 +12,6 @@
 
 **3. Generate the CNC instructions using CAM (Computer aided manufacturing software)** from the DXF file [Fusion360, VCarve, Mastercam, SheetCAM, FreeMill, BlenderCAM] 
 
-**4. Translate the CNC instructions to G-code **[Uses a "PostProcessor" typically resident within the CAM software from step 3]
+**4. Translate the CNC instructions to G-code** [Uses a "PostProcessor" typically resident within the CAM software from step 3]
+
 **5. Execute the G-code on the foam cutter hardware** [LinuxCNC ]
