@@ -1,7 +1,8 @@
 For 3-dimensional parts made up of multiple layers
 
 **1. Create a 3D model of the part** [Onshape, Solidworks, Fusion360, CATIA, CREO, Tinkercad, Blender, Sketchup, etc].  
-**2. slice the model into 2D drawings** [uses the same program] 
+**2. slice the model into 2D drawings** [uses the same program]
+
 **2b. Export out of the program into a DXF file for each** [uses the same program]
 
 <or For 2-dimensional parts of uniform cross section>
